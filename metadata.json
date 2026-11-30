@@ -1,0 +1,8 @@
+{
+  "name": "A.M. BUILDERS",
+  "description": "A.M. BUILDERS – Home Construction Company delivering residential and commercial construction, grey structure, complete finishing, home renovation, interior design, and 3D elevation designing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
